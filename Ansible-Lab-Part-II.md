@@ -32,3 +32,8 @@ Breaking this down theres a few must have fields for a playbook for best practic
 
 In addition to this we're also adding an echo message so that we can see an output checking the status of our servers "listening"
 
+Let's close this up: `ctrl+X` for exit, `y` for save, and `Enter` for complete.
+
+## The Magic!!
+
+Inside of our terminal go ahead and type out the following command: `anisble-playbook hello_ansible.yml`
