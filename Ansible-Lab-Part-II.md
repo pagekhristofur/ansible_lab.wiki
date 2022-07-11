@@ -37,3 +37,17 @@ Let's close this up: `ctrl+X` for exit, `y` for save, and `Enter` for complete.
 ## The Magic!!
 
 Inside of our terminal go ahead and type out the following command: `anisble-playbook hello_ansible.yml`
+
+BOOM! Now we've got some crosstalk!
+
+Ok, but we're not done yet. Lets do some actual devops stuff, so we feel a bit cooler now. 
+
+### DevOps Solution
+
+To this point, we've done quite a bit of work.
+
+* Installed Ansible on a Host Controller
+
+Lets start by creating ANOTHER file inside of our `/files` directory
+
+
