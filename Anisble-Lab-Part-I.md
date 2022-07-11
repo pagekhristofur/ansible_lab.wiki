@@ -119,4 +119,4 @@ This shows our servers and vital information about each.
 
 If you'd like to try your hand at more "ad hoc" commands you can review the documentation linked at the end of the notes.
 
-[Part 2 - The Playbook](link)
+[Part 2 - The Playbook](https://github.com/pagekhristofur/ansible_lab/wiki/Ansible-Lab-Part-II))
