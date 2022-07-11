@@ -1,14 +1,7 @@
 # Welcome to the Ansible_Lab wiki!
 
-Linode Project -
 
-
-Passwords: _Nology123
-Servers: 
-
-Host1 -
-170.187.148.48
-
+#PART ONE - Lab Setup
 
 
 ## Changing the Hostname
@@ -113,7 +106,7 @@ We're going to get into the host files and setup our teams servers to be configu
 
  `Enter` for complete
 
-## Our First Playbook 
+## Ad Hoc Commands
 
 Our setup is complete -> we configured our host controller and the servers being worked on, lets being by seeing if Ansible can talk to these machines.
 
@@ -129,4 +122,4 @@ This shows our servers and vital information about each.
 
 If you'd like to try your hand at more "ad hoc" commands you can review the documentation linked at the end of the notes.
 
-
+[Part 2 - The Playbook](link)
