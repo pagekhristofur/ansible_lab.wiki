@@ -1,5 +1,3 @@
-# Ansible_Lab Part II
-
 ## Writing our first Playbook
 Now that we have our environment setup with our host controller and the remaining servers assigned, lets start by making our first playbook to check for our ideal text editor. 
 
