@@ -44,12 +44,24 @@ BOOM! Now we've got some crosstalk!
 
 Ok, but we're not done yet. Lets do some actual devops stuff, so we feel a bit cooler now. 
 
-## A DevOps Solution
+### A Short Summary
 
 To this point, we've done quite a bit of work.
 
 * Installed Ansible on a Host Controller
 
-Lets start by creating ANOTHER file inside of our `/files` directory
+* Renamed our Host Controller
+
+* Created a few directories
+
+* Added servers to our inventory to manipulate
+
+* Talked to the servers using a "module" argument `ping` 
+
+* Created a "helloAnsible" playbook file that printed out some text, and made sure our handy text editor was installed.
+
+So good job, pat yourself on the back...but we're not done yet.
+
+Lets do some actual DevOps tasks by creating ANOTHER file inside of our `/files` directory
 
 
