@@ -20,6 +20,8 @@ Inside the `/files` directory lets start by making our first playbook.
        - name: run echo command`
          command: /bin/echo Hello Ansible World!
 
+### Anatomy of a playbook file
+
 Breaking this down theres a few must have fields for a playbook for best practices:
 
 `name` what the console output will log for the playbook name
@@ -34,7 +36,7 @@ In addition to this we're also adding an echo message so that we can see an outp
 
 Let's close this up: `ctrl+X` for exit, `y` for save, and `Enter` for complete.
 
-## The Magic!!
+### The Magic!!
 
 Inside of our terminal go ahead and type out the following command: `anisble-playbook hello_ansible.yml`
 
@@ -42,7 +44,7 @@ BOOM! Now we've got some crosstalk!
 
 Ok, but we're not done yet. Lets do some actual devops stuff, so we feel a bit cooler now. 
 
-### DevOps Solution
+## A DevOps Solution
 
 To this point, we've done quite a bit of work.
 
