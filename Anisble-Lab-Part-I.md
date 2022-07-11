@@ -1,6 +1,3 @@
-# Welcome to the Ansible_Lab wiki!
-
-
 #PART ONE - Lab Setup
 
 
