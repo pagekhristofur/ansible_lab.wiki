@@ -99,7 +99,7 @@ Lets run this playbook in the terminal across our two servers and see what happe
 
 At this point our servers are LIVE!!! Go ahead and copy the ip address from the terminal, and plug that into your browser of choice and you should notice the default apache2 / httpd homepage. That's cute and all, but it's too barebones let's throw a little spin on it. 
 
-## The Final Stretch
+### The Final Stretch
 
 We're gonna wrap up this module with one more essence of cool by creating our own index.html page inside of our `anisble/files` directory and loading it to the default address...
 
