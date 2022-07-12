@@ -117,14 +117,14 @@ This one is pretty simple, we're going to write ANOTHER playbook to target our s
         hosts: servers
         become: yes
         tasks:
-      - name: Copy index page
-        copy:
-          src: /etc/ansible/files/index.html
-          dest: /var/www/html/
-      - name: ensure httpd is running
-        service:
-          name: httpd
-          state: started
+        - name: Copy index page
+          copy:
+            src: /etc/ansible/files/index.html
+            dest: /var/www/html/
+        - name: ensure httpd is running
+          service:
+            name: httpd
+            state: started
 
 Run this playbook, and lets see where this gets us! `ansible-playbook update_server.yml`
 
