@@ -15,8 +15,8 @@ Inside the `/files` directory let's make our first playbook.
          tasks:
        - name: ensure nano is on machine
          yum:
-           name: nano
-           state: latest
+            name: nano
+            state: latest
        - name: run echo command`
          command: /bin/echo Hello Ansible World!
 
