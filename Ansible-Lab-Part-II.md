@@ -75,23 +75,23 @@ Here we are going to use create a live server that hosts an index.html file to s
         hosts: servers
         become: yes
         tasks:
-      - name: Install apache packages
-        yum:
-          name: httpd
-          state: present
-      - name: ensure httpd is running
-        service:
-          name: httpd
-          state: started
-      - name: Open port 80 for http access
-        firewalld:
-          service: http
-          permanent: true
-          state: enabled
-      - name: Restart the firewalld service to load in the firewall changes
-        service:
-          name: firewalld
-          state: restarted
+        - name: Install apache packages
+          yum:
+            name: httpd
+            state: present
+        - name: ensure httpd is running
+          service:
+            name: httpd
+            state: started
+        - name: Open port 80 for http access
+          firewalld:
+            service: http
+            permanent: true
+            state: enabled
+        - name: Restart the firewalld service to load in the firewall changes
+          service:
+            name: firewalld
+            state: restarted
 
 Breaking this down we're using a few modules here, `<httpd>`, and `<firewalld>` but notice something specific, up until now we haven't played with the "state" field. This is an additional argument that takes in the modules current state or "action."
 
