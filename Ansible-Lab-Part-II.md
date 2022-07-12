@@ -150,5 +150,7 @@ Now in order to take responsibility for our project, we also have to foot the bi
 
 Finally, let's run this playbook using our command `ansible-playbook update_server.yml` and then refresh that page on the browser, and the link should be closed. 
 
+One more thing in closing, you may be wondering? Why two servers?! Well for one using Ansible it is an automation tool -> so we would naturally want to duplicate our efforts; but in the world of DevOps, we are creating something called "redundancy." So ideally both servers would be serving the same information, except our "Alpha" node would be live, and our "Bravo" node would be on standby...just in case "Alpha" decides to not play nice for the day. If I were to get into next steps, I would try and figure out how we could incorporate that into this project. 
+
 That's it. Sweet deal, but this is only a FRACTION of the power of Ansible...the possibilities are endless. Please reference the links for further information and guides below. Thanks again. 
    
