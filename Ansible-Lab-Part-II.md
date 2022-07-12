@@ -95,7 +95,7 @@ Here we are going to use create a live server that hosts an index.html file to s
 
 Breaking this down we're using a few modules here, `<httpd>`, and `<firewalld>` but notice something specific, up until now we haven't played with the "state" field. This is an additional argument that takes in the modules current state or "action."
 
-Lets run this playbook in the terminal across our two servers and see what happens... `ansible-playbook server_start`
+Lets run this playbook in the terminal across our two servers and see what happens... `ansible-playbook server_start.yml`
 
 At this point our servers are LIVE!!! Go ahead and copy the ip address from the terminal, and plug that into your browser of choice and you should notice the default apache2 / httpd homepage. That's cute and all, but it's too barebones let's throw a little spin on it. 
 
