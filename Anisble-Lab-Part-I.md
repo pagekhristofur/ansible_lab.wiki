@@ -65,7 +65,7 @@ Lets reboot the server from the terminal
 
 Lets log back in with the `ssh root@ip_address` command and then use our password
 
-Now some admin tasks: we're going to change the default parameter for host key checking allowing us to ssh directly into the server without any ssh keys (for our lab environment this is ok, however in any other situation ssh keys are a must.) So lets configure our configuration file by first getting to that directory:
+Now some admin tasks: we're going to change the default parameter for host key checking allowing us to ssh directly into the server without any ssh keys (for our lab environment this is ok, however in any other situation ssh keys are a must.) So lets fix our configuration file by first getting to that directory:
 
 `cd /etc/asnible`
 
