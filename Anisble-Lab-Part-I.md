@@ -30,7 +30,7 @@ Now let's make our first script to run some basic commands allowing for ansible 
     `cd scripts`
 
   Now we're going to write our first bash script on our terminal setting up the environment to start using Ansible with our host machine:
-    `nano host_start.sh`
+    `nano host_server.sh` Here's the [Link](https://github.com/pagekhristofur/ansible_lab/blob/main/host_server.sh) for the file.
 
   The following lines will be located in our new bash script
 
@@ -50,14 +50,14 @@ Now let's make our first script to run some basic commands allowing for ansible 
 `Enter` for complete
 
 
-From CLI lets change permissions of the file
-`chmod +x host_start.sh`
+From terminal lets change permissions of the file
+`chmod +x host_server.sh`
 
 
 Now lets run that same script
-`./host_start`
+`./host_server`
 
-Lets reboot the server from the CLI
+Lets reboot the server from the terminal
 
 `reboot`
 
