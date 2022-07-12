@@ -68,7 +68,7 @@ Lets do some actual DevOps tasks by creating ANOTHER file inside of our `/files`
 
 Here we are going to use create a live server that hosts an index.html file to serve up statically online. 
 
-  Start by creating a file inside of the `ansible/files` directory called `server_start.yml` you can either copy it from this **LINK** or from below:
+  Start by creating a file inside of the `ansible/files` directory called `server_start.yml` you can either copy it from this [LINK](https://github.com/pagekhristofur/ansible_lab/blob/main/server_start.yml) or from below:
 
     ---
       - name: httpd apache webserver setup
