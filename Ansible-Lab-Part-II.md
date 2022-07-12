@@ -103,7 +103,7 @@ At this point our servers are LIVE!!! Go ahead and copy the ip address from the 
 
 We're gonna wrap up this module with one more essence of cool by creating our own index.html page inside of our `anisble/files` directory and loading it to the default address...
 
-  Here's a **LINK** to a default `index.html` with a little bit of "flair".
+  Here's a [LINK](https://github.com/pagekhristofur/ansible_lab/blob/main/index.html) to a default `index.html` with a little bit of "flair".
 
 Copy and paste that into your nano editor, so we can get cooking with this site. Save, close, and let's get back to the terminal.
 
