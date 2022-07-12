@@ -67,13 +67,13 @@ Lets log back in with the `ssh root@ip_address` command and then use our passwor
 
 Now some admin tasks: we're going to change the default parameter for host key checking allowing us to ssh directly into the server without any ssh keys (for our lab environment this is ok, however in any other situation ssh keys are a must.) So lets configure our configuration file by first getting to that directory:
 
-'cd /etc/asnible'
+`cd /etc/asnible`
 
 Configure ansible.cfg 
 
-'nano ansible.cfg'
+`nano ansible.cfg`
 
-'ctrl+W' look for "host_key_checking" then simply remove the # sign
+`ctrl+W` look for "host_key_checking" then simply remove the # sign
 
 `ctrl+X` for exit
 
@@ -87,12 +87,12 @@ We're going to get into the host files and setup our teams servers to be configu
 
   Here we're going to do some fancy variables naming and grouping of our teams servers
 
-    [linux1]
+    [servers]
 
     170.187.148.86
     170.187.148.243
 
-    [linux1:vars]
+    [servers:vars]
 
     ansible_user=root
     ansible_password=_Nology123
