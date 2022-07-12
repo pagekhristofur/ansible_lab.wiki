@@ -3,7 +3,7 @@
 
 ## Changing the Hostname
 
-Let's first start with opening our terminal and ssh-ing into our dedicated host server using: `ssh root@ip_address`
+Let's first start with opening our terminal and ssh-ing into our dedicated host server using: `ssh root@50.116.47.11`
 
   Then input the password given: `_Nology123`
 
@@ -63,7 +63,7 @@ Lets reboot the server from the terminal
 
 ## Ansible as a tool
 
-Lets log back in with the `ssh root@ip_address` command and then use our password
+Lets log back in with the `ssh root@50.116.47.11` command and then use our password
 
 To check to see if Ansible was installed on our host machine, use `ansible --version`
 
@@ -91,8 +91,8 @@ We're going to get into the host files and setup our teams servers to be configu
 
     [servers]
 
-    170.187.148.86
-    170.187.148.243
+    170.187.154.209
+    45.79.192.109
 
     [servers:vars]
 
