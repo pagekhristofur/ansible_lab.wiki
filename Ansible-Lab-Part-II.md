@@ -132,7 +132,7 @@ Now plug in either of the two server ip-addresses to view our page. There's two 
 
 Now in order to take responsibility for our project, we also have to foot the bill. I'm not to crazy about having a couple of servers for overhead cost running on the internet unless it serves a business use case. So lets conclude by doing this final task, server shutdown. 
 
-  We're going to change the `update_server.yml` file to shutdown the server. Let's go back into it with our editor `nano update_server.yml` and change the last line of this file. 
+  We're going to change the `update_server.yml` file to shutdown the server. Let's go back into it with our editor `nano update_server.yml` and change the last line or the `<state>` of our server to "stopped". 
 
     ---
       - name: Update the webserver
@@ -147,6 +147,8 @@ Now in order to take responsibility for our project, we also have to foot the bi
         service:
           name: httpd
           state: stopped
+
+Finally, let's run this playbook using our command `ansible-playbook update_server.yml` and then refresh that page on the browser, and the link should be closed. 
 
 That's it. Sweet deal, but this is only a FRACTION of the power of Ansible...the possibilities are endless. Please reference the links for further information and guides below. Thanks again. 
    
