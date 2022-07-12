@@ -109,7 +109,7 @@ Let's create that html file by opening up nano again: `nano index.html` Copy and
 
 This one is pretty simple, we're going to write ANOTHER playbook to target our servers and push the file needed in it's own path so we can broadcast our love for little kittens to the world.
 
-  Our FINAL playbook is going to use the `<httpd>` again AND the `<copy>` modules. Name this playbook `server_update.yml` Here's the **LINK** and you can see the structure below:
+  Our FINAL playbook is going to use the `<httpd>` again AND the `<copy>` modules. Name this playbook `server_update.yml` Here's the [LINK](https://github.com/pagekhristofur/ansible_lab/blob/main/server_update.yml) and you can see the structure below:
    
  
     ---
@@ -139,14 +139,14 @@ Now in order to take responsibility for our project, we also have to foot the bi
         hosts: servers
         become: yes
         tasks:
-      - name: Copy index page
-        copy:
-          src: /etc/ansible/files/index.html
-          dest: /var/www/html/
-      - name: ensure httpd is running
-        service:
-          name: httpd
-          state: stopped
+        - name: Copy index page
+          copy:
+            src: /etc/ansible/files/index.html
+            dest: /var/www/html/
+        - name: ensure httpd is running
+          service:
+            name: httpd
+            state: stopped
 
 Finally, let's run this playbook using our command `ansible-playbook update_server.yml` and then refresh that page on the browser, and the link should be closed. 
 
