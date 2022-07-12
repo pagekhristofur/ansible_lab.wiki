@@ -4,7 +4,7 @@ Now that we have our environment setup with our host controller and the remainin
 Make a directory called files inside our ansible folder. `pwd` shows that we are in fact inside the ansible directory, then use `mkdir files` and change to the `/files` folder.
 
 Inside the `/files` directory let's make our first playbook.
-    `nano hello_ansible.yml`
+    `nano hello_ansible.yml` Linked [Here](https://github.com/pagekhristofur/ansible_lab/blob/main/helloAnsible.yml)
 
   Copy this output into your new .yml file:
   
