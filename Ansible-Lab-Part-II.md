@@ -105,7 +105,7 @@ We're gonna wrap up this module with one more essence of cool by creating our ow
 
   Here's a [LINK](https://github.com/pagekhristofur/ansible_lab/blob/main/index.html) to a default `index.html` with a little bit of "flair".
 
-Copy and paste that into your nano editor, so we can get cooking with this site. Save, close, and let's get back to the terminal.
+Let's create that html file by opening up nano again: `nano index.html` Copy and paste that into your nano editor, so we can get cooking with this site. Save, close, and let's get back to the terminal.
 
 This one is pretty simple, we're going to write ANOTHER playbook to target our servers and push the file needed in it's own path so we can broadcast our love for little kittens to the world.
 
