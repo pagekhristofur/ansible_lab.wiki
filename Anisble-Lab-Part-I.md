@@ -113,9 +113,9 @@ The first command we're going to run is an "ad hoc" command by using some argume
 
 "ansible (target group of servers)linux1 (module)-m (module name) -ping"
 
-The command should look like: `ansible linux1 -m -ping`
+The command should look like: `ansible servers -m -ping`
 
-After verifying our connection to our servers, lets use an "ad hoc" or basic linux command `ansible linux1 -a "hostnamectl"`
+After verifying our connection to our servers, lets use an "ad hoc" or basic linux command `ansible servers -a "hostnamectl"`
 
 This shows our servers and vital information about each.
 
